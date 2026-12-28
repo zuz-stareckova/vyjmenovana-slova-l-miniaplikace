@@ -1,0 +1,21 @@
+{
+  "name": "Tajemství starého mlýna – Vyjmenovaná slova po L",
+  "short_name": "Mlýn – Po L",
+  "description": "Procvičování vyjmenovaných a příbuzných slov po L.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1f1710",
+  "theme_color": "#2c1e12",
+  "icons": [
+    {
+      "src": "ikona_vodnik.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "ikona_vodnik.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
